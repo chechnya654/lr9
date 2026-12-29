@@ -1,8 +1,8 @@
 import re
 
-text = "В 1 классе 11 детей, а в 21 комнате 1 стол"
+text = "В 1 класс в 1 раз"
 
-result = re.sub(r"1", "один", text)
+result = re.sub("1", "один", text)
 
 print(text)
 print(result)
